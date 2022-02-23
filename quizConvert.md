@@ -1,4 +1,4 @@
-`quizConvert(  ctquiz : string   ) : string`
+`quizConvert ( ctquiz : string ) : string`
 
 * `ctquiz`: string specifying the quiz.
 eg.
