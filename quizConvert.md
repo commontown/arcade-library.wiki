@@ -1,7 +1,6 @@
 `quizConvert ( ctquiz : string ) : string`
 
-ctquiz
-: string specifying the quiz.
+* `ctquiz`: string specifying the quiz.
 eg.
 ``` 
 1.  What is Woofles?
@@ -22,8 +21,7 @@ B.        the garden [[audio|https://dd.ca4dev.url3.net/rs/fx/tingtang2.mp3]] [[
 C.        the park
 D.        the beach##
 ```
-Returns
-: an object of this format:
+* Returns: an object of this format:
 ```
 {
   "questions":[
