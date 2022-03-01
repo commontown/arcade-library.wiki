@@ -25,25 +25,47 @@ D.        the beach##
 * returns an object of this format:
 ```
 {
-  questions: [
+  "questions":[
     {
-      body: 'What is Woofles?',
-      choices: [ 'my cat', 'my dog', 'my rabbit', 'my fish' ]
+      "body":"What is Woofles?",
+        "choices":[
+          "my cat",
+        "my dog",
+        "my rabbit",
+        "my fish"
+        ]
     },
     {
-      body: 'What colour is he?',
-      choices: [
-        'white and orange',
-        'black and brown',
-        'brown and white',
-        'grey and black'
+      "body":"What colour is he?",
+      "choices":[
+        {
+          "image":"https://go.dudu.town/skin/ca4/etitle/pic/icon-board.png"
+        },
+        {
+          "image":"https://go.dudu.town/skin/ca4/simmod/wordpop/pix/icon-gift-1.png",
+          "text":"black and brown"
+        },
+        "brown and white",
+        "grey and black"
       ]
     },
     {
-      body: 'Where is his favourite place?',
-      choices: [ 'the house', 'the garden', 'the park', 'the beach' ]
+      "body":{
+        "audio":"https://dd.ca4dev.url3.net/rs/fx/magic.mp3",
+        "text":"Where is his favourite place?"
+      },
+      "choices":[
+        "the house",
+        {
+          "audio":"https://dd.ca4dev.url3.net/rs/fx/tingtang2.mp3",
+          "image":"https://go.dudu.town/skin/ca4/simmod/wordpop/pix/icon-gift-2.png",
+          "text":"the garden"
+        },
+        "the park",
+        "the beach"
+      ]
     }
   ],
-  answers: [ 'A', 'B', 'B' ]
+  "answers":["B","C","D"]
 }
 ```
